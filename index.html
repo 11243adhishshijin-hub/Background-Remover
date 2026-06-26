@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Background Remover</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Remove Background in 1 Click</h1>
+    <p>Free AI tool to erase image backgrounds instantly</p>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <button onclick="removeBackground()">Remove Background</button>
+
+    <!-- RESULT ELEMENTS (MISSING BEFORE) -->
+    <img id="outputImage" />
+
+    <a id="downloadBtn" download="no-bg.png">Download</a>
+
+    <!-- LOADER FIXED -->
+    <div id="loadingOverlay" class="hidden">
+      <div class="spinner"></div>
+      <p>Processing...</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
